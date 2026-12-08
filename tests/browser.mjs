@@ -487,7 +487,7 @@ try {
           .isVisible(),
         true,
       );
-      assert.equal(await page.locator("#beyond h3").count(), 4);
+      assert.equal(await page.locator("#beyond h3").count(), 3);
       await page.goto(base + "/services/");
       assert.match(await page.locator("noscript").innerText(), /Please email/);
       await page.close();
